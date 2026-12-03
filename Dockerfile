@@ -1,11 +1,11 @@
 # syntax=docker/dockerfile:1
 
 # Node.js image for installing dependencies and the Bare runtime.
-ARG NODE_IMAGE=node:24.22.3-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530
+ARG NODE_IMAGE=node:24-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
 # Base image for the final image.
 ARG BASE_IMAGE=debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
 # Version of the bare-runtime-linux-<arch> package.
-ARG BARE_VERSION=1.38.0
+ARG BARE_VERSION=1.39.0
 # Set automatically by buildx (amd64, arm64).
 ARG TARGETARCH
 
