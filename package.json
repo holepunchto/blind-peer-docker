@@ -1,6 +1,6 @@
 {
   "name": "blind-peer-service",
-  "version": "1.17.0-r3",
+  "version": "1.17.0-r4",
   "description": "Docker image for blind-peer",
   "private": true,
   "scripts": {
