@@ -9,7 +9,7 @@
   "dependencies": {
     "blind-peer-cli": "^1.17.0",
     "hyperbee2": "^2.22.3",
-    "hypercore": "^11.43.1",
+    "hypercore": "^11.43.2",
     "hypercore-storage": "^3.6.0",
     "rocksdb-native": "^3.21.2"
   }
