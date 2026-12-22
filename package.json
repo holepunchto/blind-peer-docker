@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "blind-peer-cli": "^1.17.0",
-    "hypercore": "^11.42.0"
+    "hypercore": "^11.43.1"
   }
 }
